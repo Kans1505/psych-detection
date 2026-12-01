@@ -1,0 +1,5 @@
+model,val_accuracy,val_macro_f1,test_accuracy,test_macro_f1,train_seconds
+LogisticRegression,0.8121,0.8065,0.7961,0.7939,2.9
+LinearSVM,0.7919,0.7826,0.7901,0.7866,0.5
+RandomForest,0.7745,0.7577,0.7706,0.7558,12.9
+NaiveBayes,0.6591,0.5752,0.6526,0.581,0.1
