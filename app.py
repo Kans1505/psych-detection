@@ -1,6 +1,7 @@
 import os
 import joblib
 import streamlit as st
+from src.preprocess import clean_text
 
 st.set_page_config(page_title="Psychological Text Pattern Prototype")
 
@@ -38,7 +39,7 @@ else:
             if len(text.split()) < 20:
                 st.warning("Please enter at least 20 words.")
             else:
-                proba = clf.predict_proba(vec.transform([text]))[0]
+                proba = clf.predict_proba(vec.transform([clean_text(text)]))[0]
                 label = clf.classes_[proba.argmax()]
                 st.write(f"**Predicted label:** {label}")
                 st.write(f"**Confidence:** {proba.max():.2f}")
