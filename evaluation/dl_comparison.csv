@@ -1,0 +1,4 @@
+model,val_accuracy,val_macro_f1,test_accuracy,test_macro_f1,train_seconds
+LSTM,0.7168,0.708,0.6982,0.692,89.1
+GRU,0.7081,0.7058,0.6942,0.695,166.5
+RNN,0.6376,0.6384,0.6358,0.639,58.6
