@@ -1,0 +1,2 @@
+model,best_epoch,val_accuracy,val_macro_f1,test_accuracy,test_macro_f1,train_seconds
+DistilBERT,2,0.8195,0.8103,0.8082,0.7991,245.8
